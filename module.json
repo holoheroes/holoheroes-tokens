@@ -1,0 +1,81 @@
+{
+  "id": "holoheroes",
+  "title": "HoloHeroes — Dynamic Tokens (5e)",
+  "description": "Animated, static, and portrait token variants for the Foundry VTT 5e system with multi-color switching, dynamic HP bloodied/dead effects, cloud streaming, and Patreon random names & personality traits.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "HoloHeroes"
+    }
+  ],
+  "compatibility": {
+    "minimum": "12",
+    "verified": "13"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "dnd5e",
+        "type": "system",
+        "compatibility": {}
+      }
+    ]
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/holoheroes.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "ru",
+      "name": "Русский",
+      "path": "lang/ru.json"
+    }
+  ],
+  "packs": [
+    {
+      "name": "holoheroes-actors",
+      "label": "HoloHeroes Actors",
+      "path": "packs/holoheroes-actors",
+      "type": "Actor",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "holoheroes-tables",
+      "label": "HoloHeroes Name & Trait Tables",
+      "path": "packs/holoheroes-tables",
+      "type": "RollTable",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "HoloHeroes",
+      "sorting": "a",
+      "color": "#4f46e5",
+      "packs": [
+        "holoheroes-actors",
+        "holoheroes-tables"
+      ]
+    }
+  ],
+  "socket": false,
+  "url": "https://github.com/holoheroes/holoheroes-tokens",
+  "manifest": "https://github.com/holoheroes/holoheroes-tokens/releases/latest/download/module.json",
+  "download": "https://github.com/holoheroes/holoheroes-tokens/releases/download/v1.0.0/holoheroes-v1.0.0.zip"
+}
