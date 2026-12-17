@@ -1,6 +1,6 @@
 # HoloHeroes — Dynamic Tokens (5e) for Foundry VTT
 
-Cloud-backed animated, static, and portrait tokens with multi-color variants, **Character Ideas** tables, dynamic HP bloodied/dead effects, Patreon tier sync, and one-click legacy world migration for **Foundry VTT (v12 / v13)** and the **5e (`dnd5e`)** system.
+Cloud-backed animated, static, and portrait tokens with multi-color variants, **Character Ideas** tables, dynamic HP bloodied/dead effects, Patreon tier sync, and one-click legacy world migration for **Foundry VTT (v12 / v13 / v14)** and the **5e (`dnd5e`)** system.
 
 ---
 
