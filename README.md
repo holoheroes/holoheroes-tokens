@@ -17,19 +17,20 @@ Cloud-backed animated, static, and portrait tokens with multi-color variants, **
 
 ## Key Features
 
-- **Cloud Token Vault (~0.8 MB install)**: Free tokens stream directly via Cloudflare CDN; Patron tier tokens download on demand into your Foundry `Data/holoheroes/tokens/` folder without bloating your world backups.
+- **Cloud Token Vault (~0.8 MB install)**: Launch directly from the **HoloHeroes** icon at the bottom of the left **Scene Controls** bar, the **Actors Directory** header button, or **`Alt + H`** *(GM only)*. Free tokens stream directly via Cloudflare CDN; Patron tier tokens download on demand into your Foundry `Data/holoheroes/tokens/` folder without bloating your world backups.
 - **3 Formats & Color Variants**: Instant switching between **Top-Down Animated (`.webm`)**, **Top-Down Static (`.webp`)**, and **Portrait (`.webp`)** (with automatic *Lock Artwork Rotation* for portraits) plus up to 3 color schemes per token.
-- **Patreon Integration**: Connect your Patreon account directly inside **Token Vault** or **Configure Settings → HoloHeroes → Manage Patreon Connection** (`Free`, `Warrior`, `Knight`, `Hero` / `Early Bird` / `King`).
+- **Patreon Integration**: Connect your Patreon account directly inside **Token Vault** or **Configure Settings → HoloHeroes — Dynamic Tokens (5e) → Manage Patreon Connection** (`Free` / `Squire`, `Warrior`, `Knight`, `Hero` / `Early Bird` / `King`).
 - **One-Click Canvas Placement**:
-  - **Sticky** batch placement, **Random Color** (Hero+ tiers), **HP Presets** (`Standard`, `Roll Dice`, `50%`, `75%`, `150%`), and transform controls (**`[R]`** rotate, **`[X]`/`[Y]`** flip).
+  - **Sticky** batch placement, **Random Color** (Hero+ tiers), **HP Presets** (`Standard`, `Roll Dice`, `50%`, `75%`, `150%`), and transform controls (**`[R]`** / **`Shift+Scroll`** rotate, **`[X]`/`[Y]`** flip, **`[Esc]`** stop).
   - **`Place As...`**: Spawn any HoloHeroes token art using stats from any other 5e Actor in your world or installed compendiums.
-- **Character Ideas & GM Anti-Spoiler Controls**: Built-in randomized NPC names & personality traits (`Roll` or auto-roll on drop, with optional GM-only flags + chat whispers), plus configurable **Dynamic HP Visuals** (`Everyone`, `GM Only`, or `Disabled`).
+- **Character Ideas & GM Anti-Spoiler Controls**: Built-in randomized NPC names & personality traits (`Roll` or auto-roll on drop, with optional GM-only flags + chat whispers), plus configurable **Dynamic HP Visuals** (automatic Bloodied / Dead PIXI overlays & effects with `Everyone`, `GM Only`, or `Disabled` visibility).
 - **Token HUD & Hotkeys**:
-  - Click the HoloHeroes icon in the **Token HUD** (right-click token) for rapid variant switching without closing the HUD.
+  - Click the HoloHeroes icon in the **Token HUD** (right-click token) for rapid color and format switching without closing the HUD.
   - **`Alt + H`** — Open Token Vault *(GM only)*
   - **`Alt + C`** — Cycle unlocked colors on selected tokens
   - **`Alt + A`** — Toggle `Anim` / `Static` on selected tokens
-- **Legacy Module Migrator**: Existing tokens from `holoheroes-animated-tokens-dandd-5e` are automatically recognized in the Token HUD (`Legacy`), and **Configure Settings → HoloHeroes → Open Legacy Migrator** upgrades scenes or your entire world in one click.
+- **Legacy Module Migrator**: Existing tokens from `holoheroes-animated-tokens-dandd-5e` are automatically recognized in the Token HUD (`Legacy`), and **Configure Settings → HoloHeroes — Dynamic Tokens (5e) → Open Legacy Migrator** upgrades scenes or your entire world in one click.
+- **Privacy-First Usage Stats (Opt-Out)**: Can optionally send anonymized client UUID, Foundry generation, and token usage events (never collects IPs, emails, world names, or server URLs). Disable anytime in **Configure Settings → HoloHeroes — Dynamic Tokens (5e) → Share Anonymous Usage Stats**.
 
 ---
 

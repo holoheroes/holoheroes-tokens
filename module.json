@@ -1,7 +1,7 @@
 {
   "id": "holoheroes-tokens-5e",
   "title": "HoloHeroes — Dynamic Tokens (5e)",
-  "description": "Animated, static, and portrait token variants for the Foundry VTT 5e system with multi-color switching, dynamic HP bloodied/dead effects, cloud streaming, and Patreon random names & personality traits.",
+  "description": "Cloud Token Vault for Foundry VTT 5e with animated, static, and portrait token variants, multi-color switching, Character Ideas tables, Place As statblock picker, dynamic HP bloodied/dead effects, Patreon tier sync, and legacy world migration.",
   "version": "2.0.0",
   "authors": [
     {
